@@ -1,0 +1,59 @@
+:root{--bg:#f7f8fc;--card:#fff;--text:#1d2433;--muted:#5b6578;--accent:#4f46e5;--accent-2:#0ea5e9;--border:#e2e6f0;--radius:14px}
+[data-theme="dark"]{--bg:#0f1220;--card:#181c30;--text:#eef0f8;--muted:#a7afc6;--accent:#8b8bff;--accent-2:#38bdf8;--border:#2a3050}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--card);padding:8px;z-index:100}
+.site-header{position:sticky;top:0;z-index:50;background:var(--card);border-bottom:1px solid var(--border)}
+.bar{max-width:1100px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:700;font-size:1.15rem;text-decoration:none;color:var(--text)}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:6px}
+nav a{display:block;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover,nav a.active{color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent)}
+.tools{display:flex;gap:8px}
+button{font:inherit;cursor:pointer}
+.tools button,#topBtn{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:10px;padding:8px 12px}
+#menuBtn{display:none}
+.status{max-width:700px;margin:60px auto;text-align:center;padding:20px;color:var(--muted)}
+.status.error{color:#b91c1c;border:1px solid #fca5a5;background:#fef2f2;border-radius:var(--radius)}
+.status button{margin-top:10px}
+main>section,footer{max-width:1100px;margin:auto;padding:64px 20px}
+h2{font-size:1.9rem;margin:0 0 24px}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;min-height:70vh}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);margin:0;line-height:1.15}
+.role{color:var(--accent);font-weight:600;font-size:1.25rem;margin:8px 0}
+.hero img{width:100%;max-width:340px;aspect-ratio:1;object-fit:cover;border-radius:50%;border:6px solid var(--accent);margin:auto}
+.btn{display:inline-block;margin-top:12px;padding:12px 24px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.btn:hover{opacity:.9}
+.about-grid{display:grid;grid-template-columns:2fr 1fr;gap:32px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none;margin:0}
+.chip{background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);padding:4px 12px;border-radius:999px;font-size:.88rem;font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px}
+.card h3{margin:0 0 10px}
+.project{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.project img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.project .body{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.project h3{margin:0}.project p{margin:0;color:var(--muted)}
+.project .btn{align-self:flex-start;margin-top:auto;padding:8px 18px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.filters button{border:1px solid var(--border);background:var(--card);color:var(--text);padding:6px 16px;border-radius:999px}
+.filters button[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.edu{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.edu .years{color:var(--accent);font-weight:600}
+.edu+.edu{margin-top:16px}
+.contact-list{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0}
+footer{text-align:center;color:var(--muted);border-top:1px solid var(--border);padding:28px 20px}
+#topBtn{position:fixed;right:20px;bottom:20px;z-index:40}
+@media (max-width:760px){
+  #menuBtn{display:block}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--card);border-bottom:1px solid var(--border);padding:8px 20px}
+  nav.open{display:block}
+  nav ul{flex-direction:column}
+  .hero,.about-grid{grid-template-columns:1fr}
+  .hero{text-align:center;min-height:auto}
+  .hero img{order:-1;max-width:240px}
+}
