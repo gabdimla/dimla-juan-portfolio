@@ -75,7 +75,7 @@
   ],
   "projects": [
     {
-      "title": "Student Library System",
+      "title": "Chess Board Website",
       "description": "A console-based Java program that handles the logic of a student library. It has no GUI; everything runs through text input and output in the terminal.",
       "image": "images/project1.jpg",
       "imageAlt": "Cover graphic for the Student Library System, a Java console program",
@@ -98,7 +98,7 @@
       "linkText": "View repository"
     },
     {
-      "title": "Chess Board Website",
+      "title": "Student Library System",
       "description": "A static web page showing an 8x8 chess board with styled squares and the names of each white and black piece. Built to practice HTML structure and CSS layout.",
       "image": "images/project3.jpg",
       "imageAlt": "Cover graphic for the Chess Board Website project",
