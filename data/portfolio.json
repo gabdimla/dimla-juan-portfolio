@@ -80,7 +80,8 @@
       "image": "images/project1.jpg",
       "imageAlt": "Cover graphic for the Student Library System, a Java console program",
       "technologies": [
-        "Java"
+       "HTML5",
+       "CSS3"
       ],
       "link": "https://github.com/gabdimla/chess-board-website",
       "linkText": "View repository"
@@ -103,8 +104,7 @@
       "image": "images/project3.jpg",
       "imageAlt": "Cover graphic for the Chess Board Website project",
       "technologies": [
-        "HTML5",
-        "CSS3"
+        "Java"
       ],
       "link": "https://github.com/gabdimla/student-library-system",
       "linkText": "View repository"
