@@ -1,0 +1,113 @@
+{
+  "personalInfo": {
+    "name": "Juan Gabriel S. Dimla",
+    "role": "Information Technology Student",
+    "tagline": "I build programs and web apps, from C data structures to PHP APIs.",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Portrait of Juan Gabriel S. Dimla",
+    "ctaText": "View my projects",
+    "ctaLink": "#projects",
+    "email": "gabdimla@gmail.com",
+    "contactMessage": "Have a question or want to collaborate? Reach out through any of these.",
+    "footerNote": "Built with HTML, CSS, JavaScript and JSON.",
+    "about": {
+      "intro": "I'm a college student taking up Information Technology, with a growing interest in software development and web technologies.",
+      "background": "My coursework covers C data structures and algorithms, object-oriented programming in Java, and web systems with PHP, JavaScript and databases.",
+      "interests": [
+        "Programming",
+        "Web Development",
+        "Data Structures",
+        "Problem Solving"
+      ],
+      "goals": "To become a well-rounded developer who writes clean, maintainable code and builds useful software."
+    }
+  },
+  "socialLinks": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/gabdimla"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/gab.dimla"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/gab_dimla"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Languages",
+      "items": [
+        "C",
+        "Java",
+        "PHP",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Web",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JSON",
+        "REST APIs"
+      ]
+    },
+    {
+      "category": "Tools",
+      "items": [
+        "Git",
+        "GitHub",
+        "VS Code",
+        "MySQL"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology (BSIT)",
+      "years": "2nd Year (Ongoing)",
+      "description": "Currently taking courses in data structures and algorithms, intermediate programming, and web systems and technologies."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Student Library System",
+      "description": "A console-based Java program that handles the logic of a student library. It has no GUI; everything runs through text input and output in the terminal.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Cover graphic for the Student Library System, a Java console program",
+      "technologies": [
+        "Java"
+      ],
+      "link": "https://github.com/gabdimla/student-library-system",
+      "linkText": "View repository"
+    },
+    {
+      "title": "Healthcare Website",
+      "description": "A static healthcare website built to practice page structure and styling with HTML and CSS only.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Cover graphic for the Healthcare Website project",
+      "technologies": [
+        "HTML5",
+        "CSS3"
+      ],
+      "link": "https://github.com/gabdimla/healthcare-website",
+      "linkText": "View repository"
+    },
+    {
+      "title": "Chess Board Website",
+      "description": "A static web page showing an 8x8 chess board with styled squares and the names of each white and black piece. Built to practice HTML structure and CSS layout.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Cover graphic for the Chess Board Website project",
+      "technologies": [
+        "HTML5",
+        "CSS3"
+      ],
+      "link": "https://github.com/gabdimla/chess-board-website",
+      "linkText": "View repository"
+    }
+  ]
+}

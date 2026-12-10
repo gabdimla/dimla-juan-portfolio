@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Personal portfolio website powered by a JSON data file.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="#home" id="brand">Portfolio</a>
+      <nav id="nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <button id="themeBtn" type="button" aria-label="Toggle dark mode">🌓</button>
+        <button id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="loading" class="status" role="status">Loading portfolio…</div>
+  <div id="error" class="status error" role="alert" hidden></div>
+
+  <main id="main" hidden>
+    <section id="home" class="hero" aria-labelledby="heroName"></section>
+    <section id="about" aria-labelledby="aboutTitle"></section>
+    <section id="skills" aria-labelledby="skillsTitle"></section>
+    <section id="projects" aria-labelledby="projectsTitle"></section>
+    <section id="education" aria-labelledby="educationTitle"></section>
+    <section id="contact" aria-labelledby="contactTitle"></section>
+  </main>
+
+  <footer id="footer"></footer>
+  <button id="topBtn" type="button" aria-label="Back to top" hidden>↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
