@@ -25,7 +25,7 @@ h2{font-size:1.9rem;margin:0 0 24px}
 .hero{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;min-height:70vh}
 .hero h1{font-size:clamp(2rem,5vw,3.4rem);margin:0;line-height:1.15}
 .role{color:var(--accent);font-weight:600;font-size:1.25rem;margin:8px 0}
-.hero img{width:100%;max-width:340px;aspect-ratio:1;object-fit:cover;border-radius:50%;border:6px solid var(--accent);margin:auto}
+.hero img{width:100%;height:auto;max-width:340px;aspect-ratio:1;object-fit:cover;border-radius:50%;border:6px solid var(--accent);margin:auto}
 .btn{display:inline-block;margin-top:12px;padding:12px 24px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
 .btn:hover{opacity:.9}
 .about-grid{display:grid;grid-template-columns:2fr 1fr;gap:32px}
@@ -35,7 +35,7 @@ h2{font-size:1.9rem;margin:0 0 24px}
 .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px}
 .card h3{margin:0 0 10px}
 .project{padding:0;overflow:hidden;display:flex;flex-direction:column}
-.project img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.project img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
 .project .body{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
 .project h3{margin:0}.project p{margin:0;color:var(--muted)}
 .project .btn{align-self:flex-start;margin-top:auto;padding:8px 18px}
