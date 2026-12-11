@@ -18,4 +18,9 @@ HTML5, CSS3 (Flexbox, Grid, media queries), vanilla JavaScript, JSON, GitHub Pag
 - Live site: https://gabdimla.github.io/dimla-juan-portfolio/
 
 ## Screenshots
-Add `screenshots/desktop.png` and `screenshots/mobile.png` taken from the live site.
+
+### Desktop
+![Desktop view of my portfolio](desktop.png)
+
+### Mobile
+![Mobile view of my portfolio](mobile.png)
