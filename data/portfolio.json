@@ -107,14 +107,6 @@
       ],
       "link": "https://github.com/gabdimla/student-library-system",
       "linkText": "View repository"
-    },
-    {
-      "title": "Chess Mover System",
-      "description": "A java-based system that calculates all possible moves in a chess board",
-      "image": "images/project1.jpg",
-      "imageAlt": "Cover graphic for the Chess Mover System",
-      "technologies": ["Java"],
-      "linkText": "View repository"
     }
   ]
 }
